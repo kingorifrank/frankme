@@ -1,182 +1,303 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kingori Franklin Mureithi — Developer Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frank — Software Developer</title>
+<meta name="description" content="Frank — Software developer building with Java, Spring Boot and JavaScript. Based in Nairobi, Kenya.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="page-shell">
-    <div class="page-content">
 
-      <!-- Navigation -->
-  <header>
-    <nav>
-      <div class="brand">Frank<span>.dev</span></div>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-mark">Frank<span class="dot">.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#work"><span class="idx">01</span>Work</a>
+      <a href="#about"><span class="idx">02</span>About</a>
+      <a href="#skills"><span class="idx">03</span>Skills</a>
+      <a href="#contact"><span class="idx">04</span>Contact</a>
     </nav>
-  </header>
 
-  <!-- Hero Section -->
-  <section class="hero-section" id="about">
-    <div class="hero-content">
-      <div class="hero-status">
-        <span class="status-dot"></span> Available for Industrial Attachment
-      </div>
-      <h1>Building Seamless <span class="highlight">Web Apps</span> & Infrastructure</h1>
-      <p>I’m Kingori Franklin Mureithi, an IT Specialist and Developer based in Ruiru, Nairobi[cite: 1]. I bridge full-stack software application design with robust networking and hardware systems[cite: 1].</p>
-      <div class="hero-actions">
-        <a href="projects.html" class="btn btn-primary">Explore Projects</a>
-        <a href="#contact" class="btn btn-outline">Contact Me</a>
-      </div>
-    </div>
-    
-    <div class="hero-image-wrapper">
-      <div class="profile-card">
-        <img src="assests/Snapchat-984119711.jpg" alt="Kingori Franklin Mureithi">
-      </div>
-    </div>
-  </section>
+    <a class="nav-cta" href="#contact">Say hello</a>
 
-  <!-- Experience Section -->
-  <section id="experience">
-    <div class="section-header">
-      <h2>Work Experience</h2>
-      <p>My recent professional engagements and administrative roles[cite: 1].</p>
-    </div>
-    <div class="experience-list">
-      <div class="card">
-        <h3>Enkaji Traders</h3>
-        <div class="card-subtitle">Website & Systems Manager (Part-Time) | Recent – Present[cite: 1]</div>
-        <ul class="bullet-list">
-          <li>Manage website operations, content edits, and system performance to maintain optimal uptime and speed[cite: 1].</li>
-          <li>Troubleshoot internal IT infrastructure and resolve network connectivity bottlenecks[cite: 1].</li>
-          <li>Provide primary technical support, performing routine maintenance and protecting daily business data integrity[cite: 1].</li>
-        </ul>
-      </div>
-    </div>
-  </section>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
 
-  <!-- Projects Section -->
-  <section id="projects">
-    <div class="section-header">
-      <h2>Featured Projects</h2>
-      <p>A look at full-stack solutions and technical infrastructure simulations I've architected[cite: 1].</p>
-    </div>
-    <div class="grid grid-2">
-      <div class="card">
-        <h3>Boma Smart Management System</h3>
-        <div class="card-subtitle">Lead Developer — Full-Stack Web App[cite: 1]</div>
-        <p>Engineered an end-to-end property management application designed to automate housing administration and streamline landlord-tenant interactions[cite: 1].</p>
-        <ul class="bullet-list" style="margin-bottom: 1.5rem;">
-          <li>Dynamic internal dashboard to track occupancy and records[cite: 1].</li>
-          <li>Public portal for prospective clients to search vacant housing[cite: 1].</li>
-        </ul>
-        <div class="pills">
-          <span class="pill">HTML</span>
-          <span class="pill">CSS</span>
-          <span class="pill">JavaScript</span>
-          <span class="pill">PHP</span>
-          <span class="pill">MySQL</span>
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-inner">
+        <p class="eyebrow reveal">// based in Nairobi, Kenya</p>
+        <h1 class="hero-title">
+          <span class="reveal">Frank builds</span>
+          <span class="reveal">software that</span>
+          <span class="reveal">actually ships<span class="cursor">_</span></span>
+        </h1>
+
+        <div class="hero-role reveal">
+          <span class="role-label">Currently working as a</span>
+          <span class="role-text" id="roleText"></span>
+        </div>
+
+        <p class="hero-desc reveal">
+          Diploma in Information Technology student at KCA University, building
+          real products end to end — Java &amp; Spring Boot on the backend,
+          React / Next.js on the front. Currently shipping <strong>Bomaly</strong>,
+          a property &amp; rental marketplace for Nairobi.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#work" class="btn btn-primary">View the work</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
         </div>
       </div>
 
-      <div class="card">
-        <h3>Network Infrastructure Simulation</h3>
-        <div class="card-subtitle">Academic Architecture & Simulation[cite: 1]</div>
-        <p>Architected a robust Local Area Network (LAN) topology to resolve specific organizational connectivity bottlenecks[cite: 1].</p>
-        <ul class="bullet-list" style="margin-bottom: 1.5rem;">
-          <li>Configured virtual routers, switches, and end-devices via Cisco Packet Tracer[cite: 1].</li>
-          <li>Demonstrated IP addressing, data flow, and network security protocols[cite: 1].</li>
-        </ul>
-        <div class="pills">
-          <span class="pill">Cisco Packet Tracer</span>
-          <span class="pill">LAN Topology</span>
-          <span class="pill">TCP/IP</span>
-          <span class="pill">Switching</span>
+      <div class="hero-photo reveal">
+        <div class="hero-photo-frame">
+          <img src="assets/frank-photo.jpg" alt="Portrait of Frank">
         </div>
+        <span class="hero-photo-tag">// frank.jpg</span>
       </div>
+    </div>
+
+    <div class="hero-scroll reveal">
+      <span>scroll</span>
+      <div class="scroll-line"><i></i></div>
     </div>
   </section>
 
-  <!-- Skills Section -->
-  <section id="skills">
-    <div class="section-header">
-      <h2>Core Competencies</h2>
-      <p>Technologies, tools, and technical domain knowledge[cite: 1].</p>
-    </div>
-    <div class="grid grid-3">
-      <div class="card">
-        <h3>Web & Software Development</h3>
-        <p>Building functional web software and analytical tools[cite: 1].</p>
-        <div class="pills">
-          <span class="pill">HTML / CSS</span>
-          <span class="pill">JavaScript</span>
-          <span class="pill">PHP</span>
-          <span class="pill">Python</span>
-          <span class="pill">Java</span>
-          <span class="pill">C++</span>
-        </div>
-      </div>
-
-      <div class="card">
-        <h3>Networking & Telecom</h3>
-        <p>Infrastructure architecture, design, and hardware configuration[cite: 1].</p>
-        <div class="pills">
-          <span class="pill">Network Design</span>
-          <span class="pill">Packet Tracer</span>
-          <span class="pill">Routers & Switches</span>
-          <span class="pill">TCP/IP</span>
-          <span class="pill">Cable Crimping</span>
-        </div>
-      </div>
-
-      <div class="card">
-        <h3>Databases & Infrastructure</h3>
-        <p>Data management, database administration, and hardware assembly[cite: 1].</p>
-        <div class="pills">
-          <span class="pill">MySQL</span>
-          <span class="pill">MS Access</span>
-          <span class="pill">Excel</span>
-          <span class="pill">Hardware Repair</span>
-          <span class="pill">Linux / Windows CLI</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact">
-    <div class="contact-box">
-      <h2>Let's Connect</h2>
-      <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">Currently seeking an industrial attachment to contribute technical problem-solving skills to a fast-paced technology team[cite: 1].</p>
-      
-      <div class="contact-info">
-        <div class="contact-item"><strong>Location:</strong> Ruiru, Nairobi[cite: 1]</div>
-        <div class="contact-item"><strong>Phone:</strong> 0792031241[cite: 1]</div>
-        <div class="contact-item"><strong>Email:</strong> frankkingori333@gmail.com[cite: 1]</div>
-      </div>
-
-      <a href="mailto:frankkingori333@gmail.com" class="btn btn-primary">Send Email Directly</a>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>&copy; 2026 Kingori Franklin Mureithi. Built with modern HTML, CSS, and JS[cite: 1].</p>
-  </footer>
-
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>JAVA</span><span>·</span><span>SPRING BOOT</span><span>·</span>
+      <span>JAVASCRIPT</span><span>·</span><span>REACT</span><span>·</span>
+      <span>NEXT.JS</span><span>·</span><span>REST APIs</span><span>·</span>
+      <span>SQL</span><span>·</span><span>GIT</span><span>·</span>
+      <span>JAVA</span><span>·</span><span>SPRING BOOT</span><span>·</span>
+      <span>JAVASCRIPT</span><span>·</span><span>REACT</span><span>·</span>
+      <span>NEXT.JS</span><span>·</span><span>REST APIs</span><span>·</span>
+      <span>SQL</span><span>·</span><span>GIT</span><span>·</span>
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <!-- ============ WORK ============ -->
+  <section class="work" id="work">
+    <div class="section-head reveal">
+      <p class="eyebrow">// selected work</p>
+      <h2>Things I've built</h2>
+    </div>
+
+    <div class="work-list">
+
+      <article class="work-row reveal">
+        <div class="work-num">01</div>
+        <div class="work-main">
+          <h3>Bomaly</h3>
+          <p class="work-desc">
+            A property management &amp; rental marketplace built for the
+            Nairobi market. Landlord dashboards, property listings and search —
+            Next.js 14 &amp; Tailwind CSS on the frontend, with a Spring Boot
+            backend (JWT auth, property &amp; user entities) currently in progress.
+          </p>
+          <div class="carousel" data-carousel>
+            <div class="carousel-track">
+              <div class="carousel-slide"><img src="assets/1.png" alt="Slide 1"></div>
+              <div class="carousel-slide"><img src="assets/2.png" alt="Slide 2"></div>
+              <div class="carousel-slide"><img src="assets/3.png" alt="Slide 3"></div>
+              <div class="carousel-slide"><img src="assets/4.png" alt="Slide 4"></div>
+            </div>
+            <button type="button" class="carousel-btn prev" aria-label="Previous image">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" class="carousel-btn next" aria-label="Next image">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="carousel-dots"></div>
+          </div>
+          <ul class="work-tags">
+            <li>Next.js</li><li>Tailwind CSS</li><li>Spring Boot</li><li>JWT Auth</li>
+          </ul>
+        </div>
+        <a href="https://bomaly-properties.netlify.app/" class="work-link" target="_blank" rel="noopener">
+          <span>View project</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H5M12 4V11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </article>
+
+      <article class="work-row reveal">
+        <div class="work-num">02</div>
+        <div class="work-main">
+          <h3>BSM — Boma Smart Management</h3>
+          <p class="work-desc">
+            An earlier school project exploring the same idea from a
+            different angle — a property rental platform with listings,
+            tenant sign-up and a landlord-facing marketing site. Built to
+            practice full front-to-back page flows before starting Bomaly.
+          </p>
+          <div class="work-shots">
+            <img src="assets/bsm-welcome.png" alt="BSM Management landing page">
+            <img src="assets/bsm-listings.png" alt="BSM featured properties listing page">
+          </div>
+          <ul class="work-tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+        </div>
+        <a href="working-on-it.html" class="work-link" target="_blank" rel="noopener">
+          <span>View project</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H5M12 4V11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </article>
+
+      <article class="work-row reveal">
+        <div class="work-num">03</div>
+        <div class="work-main">
+          <h3>Project Three</h3>
+          <p class="work-desc">
+            Open slot — swap this in for a hackathon build, freelance job,
+            or whatever you ship next. One tight sentence and the stack.
+          </p>
+          <ul class="work-tags">
+            <li>JavaScript</li><li>Python</li>
+          </ul>
+        </div>
+        <a href="#" class="work-link">
+          <span>View project</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H5M12 4V11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p class="eyebrow">// about</p>
+        <h2>I like software that solves a problem someone actually has.</h2>
+        <p>
+          I'm a Diploma in Information Technology student at KCA University
+          in Nairobi, with a Java background and a growing interest in
+          full-stack work — from Spring Boot APIs to the React interfaces
+          people click through every day.
+        </p>
+        <p>
+          Right now that means building Bomaly end to end: a Next.js
+          frontend on the outside, and a Spring Boot service underneath it
+          learning to speak JWT. Outside of that, I'm chasing an industrial
+          attachment where I can do the same thing on a bigger team.
+        </p>
+      </div>
+
+      <div class="about-stats reveal">
+        <div class="stat">
+          <span class="stat-num">01</span>
+          <span class="stat-label">Diploma in IT<br>KCA University</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">02</span>
+          <span class="stat-label">Java-first,<br>full-stack curious</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">03</span>
+          <span class="stat-label">Building Bomaly<br>in public</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">04</span>
+          <span class="stat-label">Based in<br>Nairobi, Kenya</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="skills" id="skills">
+    <div class="section-head reveal">
+      <p class="eyebrow">// stack</p>
+      <h2>What I work with</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-col reveal">
+        <h4>Languages</h4>
+        <ul>
+          <li>Java</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+          <li>SQL</li>
+        </ul>
+      </div>
+      <div class="skill-col reveal">
+        <h4>Backend</h4>
+        <ul>
+          <li>Spring Boot</li>
+          <li>REST APIs</li>
+          <li>JWT Auth</li>
+          <li>MySQL</li>
+        </ul>
+      </div>
+      <div class="skill-col reveal">
+        <h4>Frontend</h4>
+        <ul>
+          <li>React</li>
+          <li>Next.js</li>
+          <li>Tailwind CSS</li>
+          <li>HTML / CSS</li>
+        </ul>
+      </div>
+      <div class="skill-col reveal">
+        <h4>Tooling</h4>
+        <ul>
+          <li>Git &amp; GitHub</li>
+          <li>VS Code</li>
+          <li>Postman</li>
+          <li>Windows / WSL</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="contact-inner reveal">
+      <p class="eyebrow">// contact</p>
+      <h2>Let's build<br>something.</h2>
+      <p class="contact-desc">
+        Open to industrial attachment placements, freelance work, or just
+        talking shop about Java, Spring Boot, or the Nairobi tech scene.
+      </p>
+      <a href="mailto:hello@frank.dev" class="contact-email">hello@frank.dev</a>
+
+      <div class="contact-links">
+        <a href="#" target="_blank" rel="noopener">GitHub</a>
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#" target="_blank" rel="noopener">Twitter / X</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span>© <span id="year"></span> Frank. Built with HTML, CSS &amp; JS.</span>
+    <a href="#top" class="footer-top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>

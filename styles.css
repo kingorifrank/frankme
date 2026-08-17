@@ -291,6 +291,13 @@ section{ padding:120px var(--pad); max-width:var(--max); margin:0 auto; }
   transition:background .3s var(--ease);
 }
 .work-row:hover{ background:var(--paper-alt); }
+.work-row-open{ border-bottom-style:dashed; }
+.work-row-open:hover{ background:transparent; }
+.work-row-open h3::after{
+  content:'●'; display:inline-block; margin-left:10px; font-size:8px;
+  color:var(--ink); vertical-align:middle; animation:pulse 1.8s ease-in-out infinite;
+}
+@keyframes pulse{ 0%,100%{ opacity:1; } 50%{ opacity:.25; } }
 .work-num{
   font-family:var(--font-mono); font-size:13px; color:var(--muted); padding-top:6px;
 }
@@ -423,6 +430,9 @@ section{ padding:120px var(--pad); max-width:var(--max); margin:0 auto; }
   transition:opacity .25s var(--ease);
 }
 .contact-email:hover{ opacity:.6; }
+.contact-phone{
+  margin-top:16px; font-family:var(--font-mono); font-size:13.5px; color:var(--inverse-muted);
+}
 .contact-links{ margin-top:56px; display:flex; gap:32px; flex-wrap:wrap; }
 .contact-links a{
   font-family:var(--font-mono); font-size:13px; color:var(--inverse-muted);

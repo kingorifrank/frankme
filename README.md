@@ -11,6 +11,7 @@ portfolio/
 ├── index.html      → all page content and structure
 ├── styles.css       → every visual rule (colors, type, layout, animation)
 ├── script.js        → interactivity (nav, scroll reveal, typing effect)
+├── working-on-it.html → standalone "coming soon" page for unfinished projects
 ├── assets/          → images used on the page
 │   ├── frank-photo.jpg
 │   ├── bomaly-landing.png
@@ -52,6 +53,13 @@ Everything here is plain text/HTML you can edit directly:
   your real GitHub / LinkedIn / X URLs.
 - Each project is one `<article class="work-row">` block — copy/paste one
   to add a project, or delete one to remove it.
+- The "View project" link on each row can point anywhere: an external URL
+  (like Bomaly's Netlify link), or a local page like `working-on-it.html`
+  for projects that aren't hosted yet. Both open in a new tab
+  (`target="_blank"`).
+- `working-on-it.html` is a small standalone page styled to match the
+  site — swap its text if you want a different placeholder message once
+  a project has its own real live link.
 - `.work-shots` holds the two screenshots per project; each `<img>` needs
   a `src` pointing into `assets/` and a real `alt` description.
 
@@ -89,9 +97,11 @@ animation that shifts the duplicated text track left by 50%.
 
 **Work**
 `.work-row` is a 3-column grid (number / content / "view project" link).
-`.work-shots` is the screenshot pair — grayscale by default, and the
-`.work-row:hover .work-shots img` rule is what turns them full-color when
-you hover the whole row.
+Bomaly uses an image carousel (`.carousel`) — arrow buttons and dots that
+appear on hover, auto-advancing every ~4 seconds, with swipe support on
+touch. BSM still uses the simpler side-by-side `.work-shots` pair. Both
+are grayscale by default and turn full-color on hover, matching the
+site's black-and-white theme.
 
 **About / Skills**
 Straightforward grid layouts — a 2-column split for About, a 4-column
@@ -136,6 +146,12 @@ const roles = [
   'Full-Stack Learner'
 ];
 ```
+
+5. **Image carousels** — any element wrapped in `<div class="carousel" data-carousel>` automatically gets prev/next buttons, dot indicators,
+   auto-advance, and swipe support. To add a carousel to another project,
+   copy the Bomaly markup structure (`.carousel-track` > `.carousel-slide` >
+   `img`, one slide per image) — the script finds it automatically, no JS
+   changes needed.
 
 ---
 
